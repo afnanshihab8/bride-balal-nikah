@@ -79,7 +79,7 @@ export function RoyalHero() {
           ))}
         </h1>
         <p className="hero-date">{WEDDING_DATA.eventDateDisplay}</p>
-        <p className="hero-place">{WEDDING_DATA.locationShort}</p>
+        <p className="hero-place">{WEDDING_DATA.heroPlace}</p>
       </Reveal>
       <a href="#invitation" className="scroll-cue" aria-label="Scroll to the invitation">
         <span>Scroll</span><i aria-hidden="true" />
