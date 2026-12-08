@@ -66,7 +66,7 @@ export default function App() {
           <p className="footer-sign stacked-names"><span>{WEDDING_DATA.brideName}</span><b>&amp;</b><span>{WEDDING_DATA.groomName}</span></p>
           <p>We can't wait to celebrate this beautiful beginning with you.</p>
           <p className="footer-dua">May Almighty bless this union with love, patience and barakah.</p>
-          <small>{WEDDING_DATA.eventDateShort}&nbsp;&nbsp;|&nbsp;&nbsp;{WEDDING_DATA.locationShort.toUpperCase()}</small>
+          <small>{WEDDING_DATA.eventDateShort}&nbsp;&nbsp;|&nbsp;&nbsp;{WEDDING_DATA.heroPlace.toUpperCase()}</small>
         </footer>
         <MusicToggle ref={musicRef} />
       </div>
