@@ -54,8 +54,9 @@ export function BestWishes() {
 
   return (
     <section id="wishes" className="section satin">
-      <SectionHeading eyebrow="With love from our guests" title="Best Wishes" />
-      <Reveal className="wishes-wrap">
+      <SectionHeading eyebrow="With love from our guests" title="Best Wishes" visible />
+      {/* Mounts after the wishes fetch, i.e. after App's one-time reveal observer ran, so it must be pre-revealed. */}
+      <Reveal className="wishes-wrap is-visible">
         <div className={`wishes-float${fading ? " is-fading" : ""}`}>
           {visible.map((wish, idx) => (
             <blockquote key={idx} className="wish-card" style={{ animationDelay: `${idx * 0.6}s` }}>

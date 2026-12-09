@@ -10,9 +10,9 @@ export function Reveal({ as: Tag = "div", className = "", children, ...rest }) {
   );
 }
 
-export function SectionHeading({ eyebrow, title }) {
+export function SectionHeading({ eyebrow, title, visible = false }) {
   return (
-    <Reveal className="section-heading">
+    <Reveal className={`section-heading${visible ? " is-visible" : ""}`}>
       <span className="eyebrow">{eyebrow}</span>
       <h2 className="section-title">{title}</h2>
       <div className="ornament-rule" aria-hidden="true"><i />✦<i /></div>
