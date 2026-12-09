@@ -9,6 +9,7 @@ import {
   VenueSection,
   DressCode
 } from "./components/wedding/Sections";
+import { BestWishes } from "./components/wedding/BestWishes";
 import { RsvpSection } from "./components/wedding/Rsvp";
 import { MusicToggle } from "./components/wedding/MusicToggle";
 import { InvitationOpening } from "./components/wedding/InvitationOpening";
@@ -59,6 +60,7 @@ export default function App() {
           <PhotoGallery />
           <VenueSection />
           <DressCode />
+          <BestWishes />
           <RsvpSection />
         </main>
         <footer className="site-footer satin">

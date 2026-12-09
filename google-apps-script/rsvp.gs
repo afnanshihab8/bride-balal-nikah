@@ -29,8 +29,27 @@ function doPost(e) {
   }
 }
 
-function doGet() {
+function doGet(e) {
+  const mode = (e && e.parameter && e.parameter.mode) || "";
+  if (mode === "wishes") return respond({ ok: true, wishes: getWishes_() });
   return respond({ ok: true, service: "rsvp" });
+}
+
+function getWishes_() {
+  const sheet = getSheet_();
+  const lastRow = sheet.getLastRow();
+  if (lastRow < 2) return [];
+  const rows = sheet.getRange(2, 1, lastRow - 1, HEADERS.length).getValues();
+  const wishes = [];
+  for (let i = rows.length - 1; i >= 0; i -= 1) {
+    const [, name, , attending, , wish] = rows[i];
+    const message = String(wish || "").trim();
+    if (!message || String(attending || "").toLowerCase().indexOf("accept") === -1) continue;
+    const firstName = String(name || "").trim().split(/\s+/)[0];
+    wishes.push({ name: firstName, message });
+    if (wishes.length >= 30) break;
+  }
+  return wishes;
 }
 
 function getSheet_() {
