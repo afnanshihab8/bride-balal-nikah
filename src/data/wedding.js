@@ -15,7 +15,7 @@ export const WEDDING_DATA = {
   scratchDate: { weekday: "Sunday", date: "27 December 2026", time: "5:00 PM onwards" },
   eventDateISO: "2026-12-27T17:00:00+05:30",
   eventEndISO: "2026-12-27T22:00:00+05:30",
-  locationShort: "Karunagapalli, Kollam",
+  locationShort: "Kollam",
   heroPlace: "Kollam",
   tagline: "Two souls, one beautiful beginning — we invite you to share in our joy.",
   inviteMessage:
@@ -26,7 +26,7 @@ export const WEDDING_DATA = {
     title: "The Nikkah",
     date: "Sunday, 27th December 2026",
     time: "Evening, 5:00 PM onwards",
-    venue: "Ramees Courtyard by Karbala, Karunagapalli"
+    venue: "Ramees Courtyard by Karbala, Kollam"
   },
   program: [
     { label: "The Arrival", time: "4:30 PM", detail: "Welcome drinks & seating" },
@@ -47,7 +47,7 @@ export const WEDDING_DATA = {
   },
   venueDetails: {
     name: "Ramees Courtyard by Karbala",
-    address: "Karunagapalli, Kollam District, Kerala, India",
+    address: "Kollam, Kerala, India",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=RAMEES+COURTYARD+by+KARBALA,+Karunagappally",
     mapEmbed: "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sRAMEES+COURTYARD+by+KARBALA,+Karunagappally!6i15"
   },
