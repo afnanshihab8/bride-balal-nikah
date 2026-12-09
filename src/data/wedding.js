@@ -5,7 +5,7 @@ export const WEDDING_DATA = {
   groomName: "Bilal",
   // Full names shown on the main (hero) section
   heroBride: { title: "Dr.", name: "Muneera Mujeeb", lineage: "D/O Mr. Mujeeb Rahuman & Mrs. Saifunisa Mujeeb" },
-  heroGroom: { title: "", name: "Bilal Basheer", lineage: "S/o Mr. & Mrs. Basheer" },
+  heroGroom: { title: "", name: "Bilal Basheer", lineage: "S/O Mr. & Mrs. Basheer" },
   // Where the background song starts, in seconds (e.g. 1:05 → 65). Loops back here too.
   songStartSeconds: 18,
   bismillah: "بسم الله الرحمن الرحيم",
